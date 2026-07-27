@@ -1,7 +1,8 @@
 # =========================================
 # iCourtPredict
 # AI Court Case Scheduling System
-
+# With Login Screen + Encrypted Database
+# Run: python icourtpredict.py
 # =========================================
 
 import http.server
